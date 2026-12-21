@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact | Murlidhar Home Stay & Gaushala, Narmadapuram</title>
+    <meta
+      name="description"
+      content="Book a stay or send an enquiry to Murlidhar Home Stay, Aharkhera, Narmadapuram."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Mukta:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="hdr"></header>
+    <section class="hero sub">
+      <div class="ph" style="--img: url(images/hero.png)"></div>
+      <div class="wrap">
+        <h1>Contact and booking</h1>
+        <p>Call us, message on WhatsApp or send an enquiry.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap g2" style="align-items: start">
+        <div class="box" id="enq-box">
+          <h2 id="enq-h">Send an enquiry</h2>
+          <form id="enq">
+            <div class="f2">
+              <div>
+                <label for="n">Your name</label
+                ><input id="n" name="name" required />
+              </div>
+              <div>
+                <label for="p">Phone</label
+                ><input id="p" name="phone" type="tel" required />
+              </div>
+            </div>
+            <div class="f2">
+              <div>
+                <label for="i">Check-in</label
+                ><input id="i" name="in" type="date" required />
+              </div>
+              <div>
+                <label for="o">Check-out</label
+                ><input id="o" name="out" type="date" required />
+              </div>
+            </div>
+            <div class="f2">
+              <div>
+                <label for="r">Room type</label
+                ><select id="r" name="room">
+                  <option>Luxury Cottage</option>
+                  <option>Luxury Cottage with Jacuzzi</option>
+                  <option>Traditional Hut</option>
+                  <option>Capsule Stay</option>
+                </select>
+              </div>
+              <div>
+                <label for="g">Guests</label
+                ><input
+                  id="g"
+                  name="guests"
+                  type="number"
+                  min="1"
+                  max="30"
+                  value="2"
+                  required
+                />
+              </div>
+            </div>
+            <div>
+              <label for="m">Message (optional)</label
+              ><textarea id="m" name="msg" rows="3"></textarea>
+            </div>
+            <button class="btn" type="submit">Send on WhatsApp</button>
+          </form>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <dl style="margin: 1rem 0 1.5rem">
+            <dt>Stay</dt>
+            <dd>Murlidhar Home Stay</dd>
+            <dt>Gaushala</dt>
+            <dd>Murlidhar Gaushala Dhenurdham</dd>
+            <dt>Address</dt>
+            <dd>Aharkhera, Narmadapuram</dd>
+            <dt>Phone</dt>
+            <dd><a data-phone="show" href="#"></a></dd>
+          </dl>
+          <div class="row">
+            <a class="btn" data-phone="show" href="#">Call now</a
+            ><a
+              class="btn line"
+              data-wa="Hello, I want to book a room at Murlidhar Home Stay."
+              href="#"
+              >WhatsApp</a
+            >
+          </div>
+          <iframe
+            title="Map"
+            style="
+              width: 100%;
+              height: 280px;
+              border: 0;
+              border-radius: 14px;
+              margin-top: 1.8rem;
+            "
+            loading="lazy"
+            src="https://www.google.com/maps?q=Aharkhera+Narmadapuram&output=embed"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+    <footer id="ftr"></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
